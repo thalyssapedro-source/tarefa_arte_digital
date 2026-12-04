@@ -19,4 +19,10 @@ const btnTema = document.querySelector(".btn-tema");
 btnTema.addEventListener("click", mudarTema);
 function mudarTema(){
     document.body.classList.toggle("tema-escuro");
+
+    if (document.boy.classList.contains("tema-escuro")) {
+        btn.btnTema.textoContaint = "💜​";
+    } else {
+        btnTema.textContent = "💜​";
+    }
 }
